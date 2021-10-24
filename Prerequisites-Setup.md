@@ -3,5 +3,8 @@
 * Install the 14.x version of Node, you can download the same from [Here](https://nodejs.org/en/download/)
 * Create a folder in any of your drives and name it as BlockChainWorkshop. 
 * Navigate to the BlockChainWorkshop. Right-click and select `Git Bash Here`
-* 
+* Install npm by executing the following command in git prompt - `npm install -g npm`. If you have already have npm, make sure you have version 8.0 and above. You can check by running `npm -v` in the git prompt.
+* Install Truffle, by executing the following comment in git prompt - 'npm install -g truffle'
+* Install the latest version of Ganache, you can download the same from [Here](https://www.trufflesuite.com/ganache)
+
 
