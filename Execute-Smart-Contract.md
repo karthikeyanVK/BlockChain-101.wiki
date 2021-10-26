@@ -1,6 +1,6 @@
 * In order to test the smart contract you need to add js files to the project.
-* Create a file with name as 'sendrequest.js' in blockchaing folder. 
-* Copy the code from the [gist file here](https://gist.github.com/karthikeyanVK/2202036481b2a8626df0165e31f55aed) into 'getmessage.js'
+* Create a file with the name as 'sendmessage.js' in blockchain folder. 
+* Copy the code from the [gist file here](https://gist.github.com/karthikeyanVK/2202036481b2a8626df0165e31f55aed) into 'sendmessage.js'
 * Now send the data using the following command. 
 `truffle exec sendmessage.js --network development`
 * Copy the code from the [gist file here](https://gist.github.com/karthikeyanVK/cb4fd3089990d291a20209b2ef7e8cc2) into 'getmessage.js'
