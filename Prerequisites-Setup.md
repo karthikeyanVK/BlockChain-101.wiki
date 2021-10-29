@@ -6,7 +6,7 @@
 * Update npm by executing the following command in git prompt - `npm update -g npm`. If you have already have npm, make sure you have version 8.0 and above. You can check by running `npm -v` in the git prompt.
 * Install Truffle, by executing the following comment in git prompt - `npm install -g truffle`
 * Install Ganache, by executing the following comment in git prompt - `npm install -g ganache-cli`
-* Install the latest version of Ganache, you can download the same from [Here](https://www.trufflesuite.com/ganache). After installation, click on continue on the Ganache window and then click on 'Quick Start Ethereum'
+* Download the latest version of the Ganache GUI Version, you can download the same from [Here](https://www.trufflesuite.com/ganache). After installation, click on continue on the Ganache window and then click on 'Quick Start Ethereum'
 * Open Visual Studio Code and search for 'Blockchain Development Kit for Ethereum' and install the extension
 
 
